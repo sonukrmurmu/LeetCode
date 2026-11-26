@@ -35,6 +35,7 @@ int minMoves2(int* nums, int numsSize){
     return output;
 
 }
+
 int main(){
     int arr1[3]={1,2,3};
     int arr2[4]={1,10,2,9};
