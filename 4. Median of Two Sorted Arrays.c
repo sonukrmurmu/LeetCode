@@ -8,7 +8,7 @@ double findMedianSortedArrays(int* nums1, int nums1Size, int* nums2, int nums2Si
    for(int i = 0;i<three;i++){
     if (one >= nums1Size) {
             final[i] = nums2[two++];
-        }
+        }                       
     else if (two >= nums2Size) {
             final[i] = nums1[one++];
         }
